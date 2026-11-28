@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-28T20:02:36.281693+00:00",
+"generated": "2026-11-28T20:58:06.130920+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -29,8 +29,8 @@
 "n": 95
 },
 "Bambu-Lab-Forum": {
-"ok": false,
-"err": "HTTP Error 429: Too Many Requests"
+"ok": true,
+"n": 77
 },
 "Bluesky": {
 "ok": true,
@@ -763,20 +763,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xqgz55/ca_usa_can_someone_turn_this_into_an_stl_file/",
 "created": 1794085691000,
 "author": "SnooChocolates4526",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xqfnz6",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[United States] I am looking for a resin printer that can print a 12 cm figure I deisgned and ship it :)",
-"text": "",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xqfnz6/united_states_i_am_looking_for_a_resin_printer/",
-"created": 1794082192000,
-"author": "AssassinSusie",
 "flair": "",
 "all": true,
 "dachHint": false,
