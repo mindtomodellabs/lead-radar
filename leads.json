@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-29T05:00:13.417609+00:00",
+"generated": "2026-11-29T05:58:34.643983+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -29,8 +29,8 @@
 "n": 95
 },
 "Bambu-Lab-Forum": {
-"ok": true,
-"n": 77
+"ok": false,
+"err": "HTTP Error 429: Too Many Requests"
 },
 "Bluesky": {
 "ok": true,
