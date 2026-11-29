@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-29T05:58:34.643983+00:00",
+"generated": "2026-11-29T07:00:55.832706+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -29,8 +29,8 @@
 "n": 95
 },
 "Bambu-Lab-Forum": {
-"ok": false,
-"err": "HTTP Error 429: Too Many Requests"
+"ok": true,
+"n": 77
 },
 "Bluesky": {
 "ok": true,
@@ -721,20 +721,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xr0hjc/us_wv_seeking_toys_for_kiddos/",
 "created": 1794150316000,
 "author": "SomeAd721",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xqropx",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[USA] Looking",
-"text": "Hey y'all trying to find the .stl of this cat it was on makerworld but then removed.",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xqropx/usa_looking/",
-"created": 1794118967000,
-"author": "deljos",
 "flair": "",
 "all": true,
 "dachHint": false,
