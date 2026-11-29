@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-28T23:56:58.212415+00:00",
+"generated": "2026-11-29T00:49:00.881470+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -735,20 +735,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xqropx/usa_looking/",
 "created": 1794118967000,
 "author": "deljos",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xqkrqt",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[US] Mechanism Basecase Parts",
-"text": "Hello, looking to have a couple parts printed for my mechanism basecase. Looking to have them printed in black PLA with 0.2mm layer height\n Joycon Grips: https://www.printables.com/model/1822310-steamy-joycon-grips-mechanism-basecase/files\n Backplate:\n https://www.printables.com/model/1822259-the-double-backplate-mechanism-basecase-switch-2\n Thank you!\n Edit: All set, thank you",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xqkrqt/us_mechanism_basecase_parts/",
-"created": 1794096294000,
-"author": "AltairLeoran",
 "flair": "",
 "all": true,
 "dachHint": false,
