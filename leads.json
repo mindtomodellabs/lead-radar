@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-30T00:02:14.460928+00:00",
+"generated": "2026-11-30T01:30:56.857795+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -78,7 +78,7 @@
 "last24h": 0,
 "filtered": {
 "keine ausdrückliche Druckanfrage": 7,
-"kein 3D-Druck-Bezug": 6
+"kein 3D-Druck-Bezug": 5
 },
 "leads": [
 {
@@ -679,20 +679,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xrv2px/uklondon_lookingto_get_two_divider_sets_printed/",
 "created": 1794239197000,
 "author": "lookitskris",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xrege0",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[US-NY] Need 4 pieces of an HDD hard drive stacker printed Brooklyn, can pay",
-"text": "Hi! Looking for someone to print this hard drive stacker for my home server: https://www.printables.com/model/141903-hdd-hard-disk-drive-stacker\n  Quantity: 4 pieces (the model is 2 per drive, I have 2 drives) Material: PETG preferred (it sits next to warm drives), PLA is fine otherwise Color: anything, black preferred Location: Bergen County NJ / Brooklyn. Happy to pick up locally or pay shipping  Please DM me or comment with a price including shipping. Thanks!",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xrege0/usny_need_4_pieces_of_an_hdd_hard_drive_stacker/",
-"created": 1794186564000,
-"author": "lolsalot2",
 "flair": "",
 "all": true,
 "dachHint": false,
