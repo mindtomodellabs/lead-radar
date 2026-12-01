@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-01T21:09:25.802405+00:00",
+"generated": "2026-12-01T22:53:07.325239+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -553,20 +553,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xt4ema/usafl_resin_3d_print_for_my_mini/",
 "created": 1794359390000,
 "author": "blumpkin12234",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xsyvvn",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[UK]Could somebody print a bracket for me for my steelcase chair?",
-"text": "",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xsyvvn/ukcould_somebody_print_a_bracket_for_me_for_my/",
-"created": 1794345213000,
-"author": "Slurpant",
 "flair": "",
 "all": true,
 "dachHint": false,
