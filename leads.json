@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-30T23:59:18.238784+00:00",
+"generated": "2026-12-01T01:31:49.039369+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -595,20 +595,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xsf9hi/uswasea_4_small_ikea_vidga_connectors/",
 "created": 1794290373000,
 "author": "ded-seri0s",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xs9945",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[CA-ON] Toronto — 3D printing and CAD for board game prototypes and parts",
-"text": "Hi everyone! My partner and I run 3dPrints Toronto, a small independent 3D printing service in downtown Toronto.\n We've printed board game prototypes and parts for customers, including repeat orders.\n What we offer:\n - Printing from your existing 3D files.\n - Custom 3D modelling for individual components, quoted separately.\n - Small-batch prototype parts and repeat prints.\n - Free downtown Toronto pickup by appointment.\n Our current setup is a Bambu Lab P2S with PLA and PETG. Material and colour choices depend on stock.\n For a quote, send your file or sketch, approximate dimensions, quantity, and preferred completion date. We'll review suitability, design scope and timing before agreeing to the job.\n Website: https://3dprintstoronto.com/\n Contact: https://3dprintstoronto.com/contact\n Happy to answer questions about materials or printability.",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xs9945/caon_toronto_3d_printing_and_cad_for_board_game/",
-"created": 1794271962000,
-"author": "m_still_alive",
 "flair": "",
 "all": true,
 "dachHint": false,
