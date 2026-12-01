@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-01T10:51:54.516361+00:00",
+"generated": "2026-12-01T13:06:01.740774+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -77,7 +77,7 @@
 },
 "last24h": 0,
 "filtered": {
-"keine ausdrückliche Druckanfrage": 11,
+"keine ausdrückliche Druckanfrage": 10,
 "kein 3D-Druck-Bezug": 5
 },
 "leads": [
@@ -567,20 +567,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xsyvvn/ukcould_somebody_print_a_bracket_for_me_for_my/",
 "created": 1794345213000,
 "author": "Slurpant",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xskhpn",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[London/UK] Small switches for PiBrick - FDM any filament",
-"text": "https://preview.redd.it/xpnrhcrfrr0i1.png?width=966&format=png&auto=webp&s=21459ec85459cb5eae0e1b5c633de246c04399bb\n Dimensions are 42.2mm x 10mm x 5.6mm and since these are just to switch a device on and off I think any filament will be fine. Not choosy about colour but if possible yellow/orange.",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xskhpn/londonuk_small_switches_for_pibrick_fdm_any/",
-"created": 1794310012000,
-"author": "Calcirium",
 "flair": "",
 "all": true,
 "dachHint": false,
