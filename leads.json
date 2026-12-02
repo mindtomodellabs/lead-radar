@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-02T00:32:50.935840+00:00",
+"generated": "2026-12-02T03:03:52.832576+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -511,48 +511,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xtfzm7/uk_looking_to_resin_print_4_bionicle_masks_stl/",
 "created": 1794398498000,
 "author": "cossack0",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xt60as",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[Maryland, United States] Looking for someone who can 3D print nylon for me",
-"text": "",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xt60as/maryland_united_states_looking_for_someone_who/",
-"created": 1794363991000,
-"author": "GodzillasBrotherPhil",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xt58w2",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[USA-CO] In need of printing for school",
-"text": "Hey all I desperately need a hand in printing this for a school project, the cheaper the better!",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xt58w2/usaco_in_need_of_printing_for_school/",
-"created": 1794361801000,
-"author": "Flat-Lengthiness4334",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xt4ema",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[USA-FL] Resin 3D print for my Mini",
-"text": "I have an stl file needed to be printed for my miniature. will pay.",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xt4ema/usafl_resin_3d_print_for_my_mini/",
-"created": 1794359390000,
-"author": "blumpkin12234",
 "flair": "",
 "all": true,
 "dachHint": false,
