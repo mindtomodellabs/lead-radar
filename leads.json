@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-02T12:20:20.433770+00:00",
+"generated": "2026-12-02T14:50:29.416122+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -77,7 +77,7 @@
 },
 "last24h": 0,
 "filtered": {
-"keine ausdrückliche Druckanfrage": 10,
+"keine ausdrückliche Druckanfrage": 9,
 "kein 3D-Druck-Bezug": 4
 },
 "leads": [
