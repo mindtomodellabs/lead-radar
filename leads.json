@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-03T03:18:14.205660+00:00",
+"generated": "2026-12-03T05:50:19.481129+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -413,34 +413,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xug2po/usin_print_the_ebenezer_popcorn_bucket/",
 "created": 1794498190000,
 "author": "EntireBohica3369",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xu33cx",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[UK, Southeast] Watch strap adapter",
-"text": "Hey, I'm looking to get this printed for my watches.\n https://www.printables.com/model/30102-nato-strap-adapter\n I'd need it in black using PETG, two of each for both the 16mm and 18mm version.\n Thanks in advance",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xu33cx/uk_southeast_watch_strap_adapter/",
-"created": 1794456820000,
-"author": "Shadowyboi09",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xu2htn",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[Montreal, Canada] Storage trays for board game components",
-"text": "A number of rectangular storage trays for a board game. Filament print.",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xu2htn/montreal_canada_storage_trays_for_board_game/",
-"created": 1794454988000,
-"author": "zaneprotoss",
 "flair": "",
 "all": true,
 "dachHint": false,
