@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-03T15:47:33.947223+00:00",
+"generated": "2026-12-03T17:55:29.970355+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -77,8 +77,8 @@
 },
 "last24h": 0,
 "filtered": {
-"keine ausdrückliche Druckanfrage": 10,
-"kein 3D-Druck-Bezug": 4
+"keine ausdrückliche Druckanfrage": 9,
+"kein 3D-Druck-Bezug": 3
 },
 "leads": [
 {
@@ -371,34 +371,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xv20j4/usa_ca_barbie_shoes/",
 "created": 1794556669000,
 "author": "sweeterbee1023",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xujl6r",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[US-WV] can anyone print me a 2025 GSXR-600",
-"text": "Either in a silver or grey filament. Looking for like a diecast size.",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xujl6r/uswv_can_anyone_print_me_a_2025_gsxr600/",
-"created": 1794506002000,
-"author": "grizzzee30",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xuizuu",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[US] Bunny!",
-"text": "Hello! Looking to see how much it would cost to have this rabbit printed! I would like quotes for PLA (or other filaments, im not super familiar with different types, sorry!!) as well as resin printing, thank you so much!\n https://www.thingiverse.com/thing:4050189",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xuizuu/us_bunny/",
-"created": 1794504672000,
-"author": "mothtea",
 "flair": "",
 "all": true,
 "dachHint": false,
