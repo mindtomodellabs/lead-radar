@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-05T19:34:24.788454+00:00",
+"generated": "2026-12-06T01:16:28.036183+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -77,7 +77,7 @@
 },
 "last24h": 0,
 "filtered": {
-"keine ausdrückliche Druckanfrage": 13,
+"keine ausdrückliche Druckanfrage": 12,
 "kein 3D-Druck-Bezug": 4
 },
 "leads": [
@@ -287,20 +287,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xwn1vd/ilusa_seeking_someone_for_a_nsfw_3d_print/",
 "created": 1794719338000,
 "author": "canigetamfuhhhhhhh",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xwgy38",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[MO-US] vintage lamp replacement parts",
-"text": "I have an old vintage lamp that I thought would be cool to print replacement parts for but am truly new to this world and its expenses. I have pictures with no scale but if it’s something that seems possible to someone I will get measurements or send the whole lamp. Again not even sure how this would go but would love a discussion on what I should practically expect or even if this is something even feasible! Any answers will be appreciated!",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xwgy38/mous_vintage_lamp_replacement_parts/",
-"created": 1794700305000,
-"author": "No-Device-3393",
 "flair": "",
 "all": true,
 "dachHint": false,
