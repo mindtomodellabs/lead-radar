@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-06T08:58:19.236489+00:00",
+"generated": "2026-12-06T17:44:26.455937+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -77,8 +77,8 @@
 },
 "last24h": 0,
 "filtered": {
-"keine ausdrückliche Druckanfrage": 12,
-"kein 3D-Druck-Bezug": 4
+"keine ausdrückliche Druckanfrage": 14,
+"kein 3D-Druck-Bezug": 3
 },
 "leads": [
 {
@@ -245,20 +245,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xxep9i/usapa_small_razer_laptop_charger_rubber_strap_pin/",
 "created": 1794798744000,
 "author": "itbesandrodoe",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xww3as",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[UK/NI] Modular Table Extension for Board Games",
-"text": "Hi! I’m looking for someone based in Northern Ireland (or the UK) to print this table extension I’ve found on MakerWorld.\n I’d also need the length to be scaled up by 8.25% so it comes out at 21cm, to be able to fit my player dashboards for Nemesis.\n Any help is greatly appreciated! <3\n Now resolved, thank you to u/Lito_ :)",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xww3as/ukni_modular_table_extension_for_board_games/",
-"created": 1794750945000,
-"author": "Lidl-Is-Love",
 "flair": "",
 "all": true,
 "dachHint": false,
