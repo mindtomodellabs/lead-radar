@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-07T04:39:59.727177+00:00",
+"generated": "2026-12-07T16:21:53.814850+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -77,7 +77,7 @@
 },
 "last24h": 0,
 "filtered": {
-"keine ausdrückliche Druckanfrage": 15,
+"keine ausdrückliche Druckanfrage": 14,
 "kein 3D-Druck-Bezug": 4
 },
 "leads": [
@@ -203,20 +203,6 @@
 "url": "https://www.reddit.com/r/3Dprintmything/comments/1xxzu4u/usca_los_angeles_looking_for_someone_to_print_my/",
 "created": 1794859914000,
 "author": "knowhow_LM",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xxkwe9",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[EU] [DE] Looking to get miniature parts printed",
-"text": "Hello, I'm Looking for someone that could help me print this: \n (I own the STL's)\n Thank you",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xxkwe9/eu_de_looking_to_get_miniature_parts_printed/",
-"created": 1794820569000,
-"author": "Technical-Low137",
 "flair": "",
 "all": true,
 "dachHint": false,
