@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-08T05:19:38.023793+00:00",
+"generated": "2026-12-08T17:01:46.358677+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -30,11 +30,11 @@
 },
 "Bambu-Lab-Forum": {
 "ok": true,
-"n": 78
+"n": 80
 },
 "Bluesky": {
 "ok": true,
-"n": 107
+"n": 106
 },
 "Mastodon-Suche": {
 "ok": true,
@@ -77,8 +77,8 @@
 },
 "last24h": 0,
 "filtered": {
-"keine ausdrückliche Druckanfrage": 14,
-"kein 3D-Druck-Bezug": 4
+"keine ausdrückliche Druckanfrage": 11,
+"kein 3D-Druck-Bezug": 3
 },
 "leads": [
 {
@@ -95,34 +95,6 @@
 "dachHint": false,
 "comments": 0,
 "why": "„Need something 3D printed“"
-},
-{
-"id": "reddit:1xyizzp",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[U.K, SW] Resin Print for DnD minis.",
-"text": "Hi everyone! Instead of taking work, this time, I'm giving it! \n Have a few Heroforge Minis (about 4) I need before December. Please drop quotes and turnaround times either here or to my inbox. PayPal only.",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xyizzp/uk_sw_resin_print_for_dnd_minis/",
-"created": 1794917918000,
-"author": "Renew3DUK",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
-},
-{
-"id": "reddit:1xyf0ob",
-"source": "r/3Dprintmything",
-"kind": "reddit",
-"title": "[South Korea] Looking for someone to help me with a 3d print",
-"text": "",
-"url": "https://www.reddit.com/r/3Dprintmything/comments/1xyf0ob/south_korea_looking_for_someone_to_help_me_with_a/",
-"created": 1794903636000,
-"author": "rtyui57",
-"flair": "",
-"all": true,
-"dachHint": false,
-"why": "Anfrage-Community"
 }
 ]
 }
