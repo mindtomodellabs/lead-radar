@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-08T17:01:46.358677+00:00",
+"generated": "2026-12-09T02:29:42.600362+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -34,7 +34,7 @@
 },
 "Bluesky": {
 "ok": true,
-"n": 106
+"n": 105
 },
 "Mastodon-Suche": {
 "ok": true,
