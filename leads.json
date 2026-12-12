@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-12T04:27:59.035003+00:00",
+"generated": "2026-12-12T19:59:25.543071+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -75,26 +75,26 @@
 "n": 0
 }
 },
-"last24h": 0,
+"last24h": 1,
 "filtered": {
-"keine ausdrückliche Druckanfrage": 12,
-"kein 3D-Druck-Bezug": 4
+"keine ausdrückliche Druckanfrage": 10,
+"kein 3D-Druck-Bezug": 3
 },
 "leads": [
 {
-"id": "bsky:at://did:plc:s3474tgw7rhckzrs5t5upd7y/app.bsky.feed.post/3n2t5k7db2s25",
+"id": "bsky:at://did:plc:m77lj2lhvyc7rjm7c4bigki3/app.bsky.feed.post/3n4i3se5dgc2o",
 "source": "Bluesky",
 "kind": "bluesky",
-"title": "From Digital Designs to Real-World Creations! 🖨️",
-"text": "From Digital Designs to Real-World Creations! 🖨️\n\nNeed something 3D printed?\n\nPrint Perfecto brings ideas to life in Madurai with:\n\nHave a design? Let's make it real!\n\n📍 Madurai, Tamil Nadu\n📞 +91 86673 11552\n🌐 www.printperfecto3d.com",
-"url": "https://bsky.app/profile/printperfecto.bsky.social/post/3n2t5k7db2s25",
-"created": 1795265733628,
-"author": "printperfecto.bsky.social",
+"title": "The world needs more cute stuff. Look what our 3D printer will print for me today. 🥰",
+"text": "The world needs more cute stuff. Look what our 3D printer will print for me today. 🥰\n\nwww.thingiverse.com/thing:4051590",
+"url": "https://bsky.app/profile/penguinpebbles.bsky.social/post/3n4i3se5dgc2o",
+"created": 1797084925758,
+"author": "penguinpebbles.bsky.social",
 "flair": "",
 "all": false,
 "dachHint": false,
-"comments": 0,
-"why": "„Need something 3D printed“"
+"comments": 1,
+"why": "„print for me“"
 }
 ]
 }
