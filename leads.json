@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-24T07:55:24.420292+00:00",
+"generated": "2026-12-24T15:26:36.007151+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -34,7 +34,7 @@
 },
 "Bluesky": {
 "ok": true,
-"n": 105
+"n": 106
 },
 "Mastodon-Suche": {
 "ok": true,
@@ -75,12 +75,27 @@
 "n": 0
 }
 },
-"last24h": 0,
+"last24h": 1,
 "filtered": {
-"keine ausdrückliche Druckanfrage": 16,
+"keine ausdrückliche Druckanfrage": 17,
 "kein 3D-Druck-Bezug": 5
 },
 "leads": [
+{
+"id": "bsky:at://did:plc:a3isup4jwblifof4rnceqyvy/app.bsky.feed.post/3n5gb7lox3k2a",
+"source": "Bluesky",
+"kind": "bluesky",
+"title": "Bei Gaddafis wurde gebacken ☺️",
+"text": "Bei Gaddafis wurde gebacken ☺️\n\n(Ich hab den Werkstudenten die Förmchen 3D-drucken lassen.)",
+"url": "https://bsky.app/profile/quappiinblau.bsky.social/post/3n5gb7lox3k2a",
+"created": 1798121530747,
+"author": "quappiinblau.bsky.social",
+"flair": "",
+"all": false,
+"dachHint": false,
+"comments": 0,
+"why": "„drucken lassen“"
+},
 {
 "id": "bsky:at://did:plc:m77lj2lhvyc7rjm7c4bigki3/app.bsky.feed.post/3n4i3se5dgc2o",
 "source": "Bluesky",
