@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-31T02:59:55.913815+00:00",
+"generated": "2026-12-31T10:30:23.315999+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -34,7 +34,7 @@
 },
 "Bluesky": {
 "ok": true,
-"n": 104
+"n": 105
 },
 "Mastodon-Suche": {
 "ok": true,
@@ -75,12 +75,27 @@
 "n": 0
 }
 },
-"last24h": 0,
+"last24h": 1,
 "filtered": {
-"keine ausdrückliche Druckanfrage": 14,
+"keine ausdrückliche Druckanfrage": 13,
 "kein 3D-Druck-Bezug": 4
 },
 "leads": [
+{
+"id": "bsky:at://did:plc:ltprnoanfqz7o3w7thu362hc/app.bsky.feed.post/3n5xar4zobs2j",
+"source": "Bluesky",
+"kind": "bluesky",
+"title": "Nice, Mike still had the 3D files for Yachiyo's staff he bought me 👀",
+"text": "Nice, Mike still had the 3D files for Yachiyo's staff he bought me 👀\nGuess I need to ask someone to print them for me and learn how to make a staff I can disassemble for cons?",
+"url": "https://bsky.app/profile/nuigurumisaku.bsky.social/post/3n5xar4zobs2j",
+"created": 1798705161156,
+"author": "nuigurumisaku.bsky.social",
+"flair": "",
+"all": false,
+"dachHint": false,
+"comments": 0,
+"why": "„print them for me“"
+},
 {
 "id": "bsky:at://did:plc:a3isup4jwblifof4rnceqyvy/app.bsky.feed.post/3n5gb7lox3k2a",
 "source": "Bluesky",
