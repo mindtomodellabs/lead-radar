@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-31T10:30:23.315999+00:00",
+"generated": "2026-12-31T18:04:46.916589+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -30,7 +30,7 @@
 },
 "Bambu-Lab-Forum": {
 "ok": true,
-"n": 81
+"n": 82
 },
 "Bluesky": {
 "ok": true,
@@ -77,8 +77,8 @@
 },
 "last24h": 1,
 "filtered": {
-"keine ausdrückliche Druckanfrage": 13,
-"kein 3D-Druck-Bezug": 4
+"keine ausdrückliche Druckanfrage": 11,
+"kein 3D-Druck-Bezug": 3
 },
 "leads": [
 {
