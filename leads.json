@@ -1,5 +1,5 @@
 {
-"generated": "2027-01-01T20:41:28.505144+00:00",
+"generated": "2027-01-02T01:43:16.488522+00:00",
 "status": {
 "r/3Dprintmything": {
 "ok": false,
@@ -25,8 +25,8 @@
 "n": 40
 },
 "Lemmy-Suche": {
-"ok": false,
-"err": "The read operation timed out"
+"ok": true,
+"n": 95
 },
 "Bambu-Lab-Forum": {
 "ok": true,
@@ -77,7 +77,7 @@
 },
 "last24h": 0,
 "filtered": {
-"keine ausdrückliche Druckanfrage": 6,
+"keine ausdrückliche Druckanfrage": 11,
 "kein 3D-Druck-Bezug": 4
 },
 "leads": [
